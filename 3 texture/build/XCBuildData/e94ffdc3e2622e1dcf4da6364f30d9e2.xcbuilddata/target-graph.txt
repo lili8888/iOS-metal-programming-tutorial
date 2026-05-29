@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target '3 texture' in project '3 texture' (no dependencies)
